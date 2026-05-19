@@ -14,7 +14,8 @@ const geistMono = Geist_Mono({
 
 export const metadata: Metadata = {
   title: "PremiumTec Zimbabwe | Premium Hardware Showroom",
-  description: "Zimbabwe's most premium digital hardware showroom. Curated elite technology for creators, professionals, gamers, and power users.",
+  description:
+    "Zimbabwe's most premium digital hardware showroom. Curated elite technology for creators, professionals, gamers, and power users.",
 };
 
 export default function RootLayout({
